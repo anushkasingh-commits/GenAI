@@ -1,0 +1,6 @@
+metric,naive_baseline,required_pipeline
+Hit Rate @3,0.0,0.0
+MRR,0.0,0.0
+Answer Correctness,0.0,0.0
+Faithfulness,0.11,0.33
+Refusal Rate,0.0,0.0

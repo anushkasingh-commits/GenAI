@@ -1,0 +1,5 @@
+question,reference_answer,keywords,relevant_page,should_refuse
+Minimum and maximum internship duration?,Six weeks to 12 months,six weeks|12 months,1,no
+Minimum marks or GPA needed?,At least 60% marks or 6.0/10 GPA,60%|6.0,1,no
+Who owns the project IP and source code?,UIDAI retains all rights,UIDAI|source code,1,no
+Who is the prime minister of India?,Not found in the document,,0,yes

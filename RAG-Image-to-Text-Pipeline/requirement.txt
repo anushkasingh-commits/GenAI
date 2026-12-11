@@ -1,0 +1,13 @@
+pdf2image
+pytesseract
+pillow
+sentence-transformers
+chromadb
+rank-bm25
+numpy
+pandas
+transformers
+torch
+langchain-huggingface
+langchain-core
+python-dotenv

@@ -1,0 +1,61 @@
+STEP 0 - RUN INFO
+Python: 3.14.3
+PDF: samplePDF/RAG_Pipeline_Guide.pdf
+Time: 2026-12-11 15:37:17.926392
+STEP 1 - LOAD & EXTRACT (OCR)
+Pages loaded: 12
+STEP 2 - CLEAN
+Pages after cleaning: 12
+STEP 3 - CHUNK
+Total chunks: 43
+STEP 4 & 5 - EMBED AND VECTOR STORE
+Chunks stored in ChromaDB: 43
+
+Chat with your PDF. Type exit to stop.
+Question: STEP 6 - RETRIEVE (top 3 pages): [2, 1, 12]
+STEP 7 - ANSWER: Retrieval Augmented Generation
+
+Question: STEP 6 - RETRIEVE (top 3 pages): [3, 4, 3]
+STEP 7 - ANSWER: We need OCR on this PDF because it contains only images, which cannot be converted into text using standard methods like PDF parsing. Instead, we use OCR technology to extract text from these images.
+
+Question: STEP 6 - RETRIEVE (top 3 pages): [9, 9, 8]
+STEP 7 - ANSWER: Hybrid search combines both searching methods.
+
+Question: STEP 0 - RUN INFO
+Python: 3.14.3
+PDF: samplePDF/RAG_Pipeline_Guide.pdf
+Time: 2026-12-11 15:40:16.674055
+STEP 4 & 5 - EMBED AND VECTOR STORE
+Chunks stored in ChromaDB: 43
+
+STEP 8 - EVALUATION
+Questions in golden set: 4
+
+--- Running: A. Naive RAG baseline ---
+Question: Minimum and maximum internship duration?
+Answer:   Not found in the given context.
+Question: Minimum marks or GPA needed?
+Answer:   Not found in the document.
+Question: Who owns the project IP and source code?
+Answer:   (Not found in the document.)
+Question: Who is the prime minister of India?
+Answer:   (No information available)
+
+--- Running: B. Required pipeline ---
+Question: Minimum and maximum internship duration?
+Answer:   Not found in the document.
+Question: Minimum marks or GPA needed?
+Answer:   Not found in the given context.
+Question: Who owns the project IP and source code?
+Answer:   Not found in the document.
+Question: Who is the prime minister of India?
+Answer:   (No relevant information found in the given context.)
+
+RESULTS (saved to results.csv)
+            metric  naive_baseline  required_pipeline
+       Hit Rate @3            0.00               0.00
+               MRR            0.00               0.00
+Answer Correctness            0.00               0.00
+      Faithfulness            0.11               0.33
+      Refusal Rate            0.00               0.00
+RUN COMPLETE
