@@ -139,19 +139,15 @@ Results from the most recent run of `python main.py`, saved in `results.json`:
 
 | # | Generated Answer | Sources |
 |---|---|---|
-| Q1 | `<paste answer from results.json>` | `<page and chunk ID>` |
+| Q1 | `SECTION 3.1: EMPLOYEE STOCK OWNERSHIP PLAN (ESOP) VESTING SCHEDULE Full-time Band-3 and above engineers receive equity grants under the NovaPay 2026 ESOP Plan.` | `Page 11 (page11-chunk0)` |
 | Q2 | `[not found]` | None |
-| Q3 | `<paste answer from results.json>` | `<page and chunk ID>` |
-| Q4 | `<paste answer from results.json>` | `<page and chunk ID>` |
+| Q3 | `For Tier-1 international cities (specifically London, New York, Tokyo, Zurich, and Singapore), the maximum daily hotel lodging reimbursement cap is $350 USD per night (excluding local occupancy taxes).` | `Page 27 (page27-chunk0` |
+| Q4 | `SECTION 8.4: PARENTAL & PATERNITY LEAVE ENTITLEMENTS All full-time NovaPay employees globally are entitled to 6 weeks (30 working days) of 100% paid paternity leave following the birth or legal adoption of a child.` | `Page 39 (page39-chunk0)` |
 | Q5 | `[not found]` | None |
 
 ## Expected vs. Actual
 
 Compare the generated answers above with the expected answers in the assessment table. The generated answers are extracted sentences, so they may be shorter than the expected summaries but should contain the same key facts. If a generated answer omits a key figure, the expected answer is the reference.
-
-## Execution Output
-
-![Project execution output](screenshot.png)
 
 ## Limitations
 
